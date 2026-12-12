@@ -10,11 +10,11 @@ test.md:9:11:Microsoft.Terms:Prefer 'upper left' over 'top-left'.
 test.md:9:36:Microsoft.Terms:Prefer 'toward' over 'towards'.
 test.md:9:48:Microsoft.Terms:Prefer 'lower right' over 'bottom right'.
 test.md:13:15:Microsoft.Terms:Prefer 'check spelling' over 'spell check'.
-test.md:13:30:Microsoft.Avoid:Don't use 'the below'. See the A-Z word list for details.
+test.md:13:30:Microsoft.Discouraged:Don't use 'the below'. See the A-Z word list for details.
 test.md:15:1:Microsoft.Vocab:Verify your use of 'Set a' with the A-Z word list.
 test.md:15:7:Microsoft.Terms:Prefer 'breakpoint' over 'break point'.
-test.md:15:31:Microsoft.Avoid:Don't use 'soft copy'. See the A-Z word list for details.
-test.md:17:1:Microsoft.Avoid:Don't use 'Cyber-security'. See the A-Z word list for details.
+test.md:15:31:Microsoft.Discouraged:Don't use 'soft copy'. See the A-Z word list for details.
+test.md:17:1:Microsoft.Discouraged:Don't use 'Cyber-security'. See the A-Z word list for details.
 test.md:19:9:Microsoft.Vocab:Verify your use of 'crashed' with the A-Z word list.
 test.md:19:34:Microsoft.Vocab:Verify your use of 'bug fix' with the A-Z word list.
 test.md:21:19:Microsoft.Terms:Prefer 'turn off' over 'Power off'.

@@ -1,0 +1,36 @@
+extends: existence
+message: "Don't use '%s'. See the A-Z word list for details."
+# A-Z word list terms to avoid, as warnings: added after Avoid.yml, so a
+# style update doesn't fail a CI run that passed before it.
+link: https://learn.microsoft.com/en-us/style-guide
+ignorecase: true
+level: warning
+tokens:
+  - 'the below'
+  - 'bluescreen(?:s|ed|ing)?'
+  - 'cell(?:ular)? phones?'
+  - 'child folders?'
+  - 'compressor/decompressor'
+  - 'coder/decoder'
+  - 'cut-and-replace'
+  - 'cyber-[a-z]+'
+  - 'dot-coms?'
+  - 'dvd(?:-rom)? discs?'
+  - 'dynalinks?'
+  - 'edutainment'
+  - 'either/or'
+  - 'soft[- ]cop(?:y|ies)'
+  - 'hot links?'
+  - 'left-hand'
+  - 'right-hand'
+  - 'obsolet(?:es|ed|ing)'
+  - 'outputt(?:ed|ing)'
+  - 'pull-down'
+  - 'range selections?'
+  - 'software-plus-services'
+  - 'subaddress(?:es)?'
+  - 'wordwrap(?:s|ped|ping)?'
+  - 'word[- ]process(?:es|ed)?'
+  - '(?:de|un)zoom(?:s|ed|ing)?'
+  - 'video displays?'
+  - 'search and replace'
