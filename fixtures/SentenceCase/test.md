@@ -8,5 +8,4 @@ iOS and macOS are supported. npm installs the package.
 
 The value is 3. then the next sentence starts lowercase.
 
-- a list item that starts lowercase
 - A list item that doesn't

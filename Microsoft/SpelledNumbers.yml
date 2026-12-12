@@ -3,7 +3,7 @@ message: "Spell out '%s' in body text: use words for zero through nine."
 link: 'https://learn.microsoft.com/en-us/style-guide/numbers#numerals-vs-words'
 nonword: true
 level: suggestion
-scope: summary
+scope: [paragraph, list]
 tokens:
   # A numeral before a plural count noun; measurements, percentages, and
   # other units keep their numerals.
