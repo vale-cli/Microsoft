@@ -1,0 +1,24 @@
+$ cdf ${ROOTDIR}/fixtures/WordList
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:1:Microsoft.Terms:Prefer 'restart' over 'Reboot'.
+test.md:3:39:Microsoft.Terms:Prefer 'to the clipboard' over 'onto the clipboard'.
+test.md:5:1:Microsoft.Terms:Prefer 'the data is' over 'The data are'.
+test.md:5:26:Microsoft.Terms:Prefer 'database' over 'data base'.
+test.md:7:16:Microsoft.Terms:Prefer 'canceled' over 'cancelled'.
+test.md:7:46:Microsoft.Terms:Prefer 'labeled' over 'labelled'.
+test.md:9:11:Microsoft.Terms:Prefer 'upper left' over 'top-left'.
+test.md:9:36:Microsoft.Terms:Prefer 'toward' over 'towards'.
+test.md:9:48:Microsoft.Terms:Prefer 'lower right' over 'bottom right'.
+test.md:13:15:Microsoft.Terms:Prefer 'check spelling' over 'spell check'.
+test.md:13:30:Microsoft.Avoid:Don't use 'the below'. See the A-Z word list for details.
+test.md:15:1:Microsoft.Vocab:Verify your use of 'Set a' with the A-Z word list.
+test.md:15:7:Microsoft.Terms:Prefer 'breakpoint' over 'break point'.
+test.md:15:31:Microsoft.Avoid:Don't use 'soft copy'. See the A-Z word list for details.
+test.md:17:1:Microsoft.Avoid:Don't use 'Cyber-security'. See the A-Z word list for details.
+test.md:19:9:Microsoft.Vocab:Verify your use of 'crashed' with the A-Z word list.
+test.md:19:34:Microsoft.Vocab:Verify your use of 'bug fix' with the A-Z word list.
+test.md:21:19:Microsoft.Terms:Prefer 'turn off' over 'Power off'.
+test.md:23:6:Microsoft.Terms:Prefer 'inside' over 'inside of'.
+test.md:25:24:Microsoft.Terms:Prefer 'Wi-Fi' over 'wifi'.
+test.md:27:32:Microsoft.Terms:Prefer 'restore' over 'undelete'.
+test.md:29:23:Microsoft.Vocab:Verify your use of 'etc' with the A-Z word list.

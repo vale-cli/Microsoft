@@ -27,3 +27,18 @@ tokens:
   - set (?:a|an|the|your)
   - she
   - specify
+  - 'bug fix(?:es)?'
+  - 'crash(?:es|ed|ing)?'
+  - 'checkbox(?:es)?'
+  - 'etc\.?'
+  - 'file extensions?'
+  - 'finaliz(?:e|es|ed|ing)'
+  - 'interfac(?:ed|ing)'
+  - 'manipulat(?:e|es|ed|ing)'
+  - 'pop(?:s|ped|ping)? up'
+  - 'print out'
+  - 'start(?:s|ed|ing)? up'
+  - 'log(?:in|out)s?'
+  - 'find[- ]and[- ]replace'
+  - 'euroland'
+  - 'eurozone'

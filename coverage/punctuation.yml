@@ -31,4 +31,5 @@ quotation-marks: true
 # Semicolon.yml
 semicolons: true
 
-slashes: false
+# Slashes.yml, Vocab.yml
+slashes: true

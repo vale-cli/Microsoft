@@ -10,5 +10,7 @@ just-once: false
 titles-and-headings: true
 
 lowercase-the-spelled-out-term: false
-a-or-an: false
-possessive-form: false
+# AcronymArticles.yml
+a-or-an: true
+# AcronymPossessive.yml
+possessive-form: true

@@ -1,0 +1,14 @@
+extends: existence
+message: "Avoid the possessive '%s' unless the acronym names a person or organization."
+link: 'https://learn.microsoft.com/en-us/style-guide/acronyms#avoid-the-possessive-form'
+nonword: true
+level: suggestion
+exceptions:
+  - CEO's
+  - CEO’s
+  - CFO's
+  - CFO’s
+  - CTO's
+  - CTO’s
+tokens:
+  - '\b[A-Z]{2,}[''’]s\b'

@@ -1,0 +1,10 @@
+extends: existence
+message: "Use commas in '%s'."
+link: 'https://learn.microsoft.com/en-us/style-guide/numbers#commas-in-numbers'
+nonword: true
+level: suggestion
+tokens:
+  # A count of five or more digits, or a dollar amount of four or more.
+  # Four-digit counts are left alone: they can't be told apart from years.
+  - '(?<![\w.,:#/$-])\d{5,}(?= (?:[a-z]+s|baud)\b)'
+  - '\$\d{4,}(?![\d,])'

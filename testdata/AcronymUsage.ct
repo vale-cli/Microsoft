@@ -1,0 +1,10 @@
+$ cdf ${ROOTDIR}/fixtures/AcronymUsage
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:6:Microsoft.AcronymArticles:Check the article in 'a API': use 'a' or 'an' by how the acronym sounds.
+test.md:3:17:Microsoft.AcronymArticles:Check the article in 'a HTML': use 'a' or 'an' by how the acronym sounds.
+test.md:3:34:Microsoft.AcronymArticles:Check the article in 'a SSH': use 'a' or 'an' by how the acronym sounds.
+test.md:5:9:Microsoft.AcronymArticles:Check the article in 'an URL': use 'a' or 'an' by how the acronym sounds.
+test.md:5:28:Microsoft.AcronymArticles:Check the article in 'an CLI': use 'a' or 'an' by how the acronym sounds.
+test.md:9:5:Microsoft.AcronymPossessive:Avoid the possessive 'IDE's' unless the acronym names a person or organization.
+test.md:9:28:Microsoft.AcronymPossessive:Avoid the possessive 'FAQ's' unless the acronym names a person or organization.
+test.md:13:1:Microsoft.AcronymArticles:Check the article in 'A ISP': use 'a' or 'an' by how the acronym sounds.

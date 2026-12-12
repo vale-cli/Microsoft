@@ -1,0 +1,8 @@
+$ cdf ${ROOTDIR}/fixtures/SpelledNumbers
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:22:Microsoft.SpelledNumbers:Spell out '5 databases' in body text: use words for zero through nine.
+test.md:3:38:Microsoft.SpelledNumbers:Spell out '3 apps' in body text: use words for zero through nine.
+test.md:5:10:Microsoft.SpelledNumbers:Spell out '7 years' in body text: use words for zero through nine.
+test.md:13:17:Microsoft.NumberCommas:Use commas in '65000'.
+test.md:13:43:Microsoft.NumberCommas:Use commas in '$30000'.
+test.md:13:53:Microsoft.NumberCommas:Use commas in '14400'.

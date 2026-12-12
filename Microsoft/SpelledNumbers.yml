@@ -1,0 +1,10 @@
+extends: existence
+message: "Spell out '%s' in body text: use words for zero through nine."
+link: 'https://learn.microsoft.com/en-us/style-guide/numbers#numerals-vs-words'
+nonword: true
+level: suggestion
+scope: summary
+tokens:
+  # A numeral before a plural count noun; measurements, percentages, and
+  # other units keep their numerals.
+  - '(?<![\w.,$:/×-])[2-9] (?!(?:bits|bytes|cm|columns|degrees|feet|GB|grams|inches|KB|MB|meters|miles|percent|pixels|points|pounds|px|rows|steps|TB|volumes)\b)[a-z]+s\b'

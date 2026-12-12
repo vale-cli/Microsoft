@@ -1,4 +1,5 @@
-zero-through-nine: false
+# SpelledNumbers.yml
+zero-through-nine: true
 
 # Percentages.yml
 percentages: true
@@ -6,7 +7,8 @@ percentages: true
 # Units.yml
 measurements: true
 
-commas-in-numbers: false
+# NumberCommas.yml
+commas-in-numbers: true
 
 # DateNumbers.yml, DateOrder.yml
 numbers-in-dates: true

@@ -1,0 +1,10 @@
+extends: existence
+message: "Check the article in '%s': use 'a' or 'an' by how the acronym sounds."
+link: 'https://learn.microsoft.com/en-us/style-guide/acronyms#use-a-or-an-depending-on-pronunciation'
+nonword: true
+level: warning
+tokens:
+  # Spelled letter by letter, these start with a vowel sound.
+  - '\b[Aa] (?:ACL|API|FTP|HDMI|HTML|HTTPS?|IDE|IP|ISP|LED|LLM|MCP|MSI|NPM|OS|RSS|SDK|SMS|SSD|SSH|SSL|SVG|XML)s?\b'
+  # These start with a consonant sound.
+  - '\b[Aa]n (?:CLI|CPU|CSS|CSV|DLL|DNS|GPU|GUI|JSON|PDF|UI|URI|URL|USB|VM)s?\b'

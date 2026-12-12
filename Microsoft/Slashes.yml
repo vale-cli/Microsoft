@@ -1,0 +1,13 @@
+extends: existence
+message: "Don't use a slash as a substitute for 'or' in '%s'."
+link: 'https://learn.microsoft.com/en-us/style-guide/punctuation/slashes'
+nonword: true
+level: suggestion
+exceptions:
+  - client/server
+  - country/region
+  - input/output
+  - on/off
+  - read/write
+tokens:
+  - '(?<![\w./:@~-])[a-z]{3,}/[a-z]{3,}(?![\w/.:-])'

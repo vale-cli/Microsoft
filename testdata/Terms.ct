@@ -60,7 +60,6 @@ test.md:69:12:Microsoft.Terms:Prefer 'license terms' over 'licensing terms'.
 test.md:69:35:Microsoft.Terms:Prefer 'Microsoft Software License Terms' over 'End-User License Agreement'.
 test.md:71:1:Microsoft.Terms:Prefer 'we recommend' over 'Microsoft recommends'.
 test.md:71:22:Microsoft.Terms:Prefer 'bold' over 'bolded'.
-test.md:71:39:Microsoft.Terms:Prefer 'dialog box' over 'pop-up window'.
 test.md:71:56:Microsoft.Terms:Prefer 'dialog box' over 'dialogue box'.
 test.md:73:9:Microsoft.Terms:Prefer 'different from' over 'different to'.
 test.md:73:26:Microsoft.Terms:Prefer 'destination drive' over 'target drive'.

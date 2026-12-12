@@ -30,7 +30,7 @@ swap:
   "(?:bolded|boldfaced|boldface)": bold
   "(?:end-user license agreement|EULA)": Microsoft Software License Terms
   "(?:microsoft recommends|it is recommended)": we recommend
-  "(?:pop-up window|dialogue box)": dialog box
+  "dialogue box": dialog box
   "maximize (?:box|icon)": Maximize button
   "minimize (?:box|icon)": Minimize button
   "(?:K byte|KByte)": KB
@@ -101,3 +101,99 @@ swap:
   wireless phone: phone
   zb: ZB
   zeroes: zeros
+  'backtabs?': Shift+Tab
+  'weblogs?': blog
+  'bottom[- ]left': lower left
+  'bottom[- ]right': lower right
+  'cancelled': canceled
+  'cancelling': canceling
+  'catalogues?': catalog
+  '(?:centers?|centered|centering) around': center on
+  'onto the clipboard': to the clipboard
+  '(?:c prompt|command-line prompt)': command prompt
+  'context sensitive': context-sensitive
+  'datum': data
+  'the data are': the data is
+  'databinding': data binding
+  'data bases?': database
+  'data centers?': datacenter
+  'data grams?': datagram
+  'back space': backspace
+  'bit maps?': bitmap
+  'break points?': breakpoint
+  'codepoints?': code point
+  'end points?': endpoint
+  'defrag(?:s|ged|ging)?': defragment
+  'dialup': dial-up
+  'drive (?:specification|designator|designation)s?': drive name
+  'e-forms?': form
+  'imbed(?:s|ded|ding)?': embed
+  'environment strings?': environment variable
+  'Far East': East Asia
+  'far-left': leftmost
+  'far-right': rightmost
+  'directory icons?': folder icon
+  'bottom running heads?': footer
+  'friendly names?': display name
+  'gamepads?': game pad
+  'gr[ae]yed[- ]out': not available
+  'grid lines?': gridline
+  'groupbox(?:es)?': group box
+  '(?:half an inch|one-half inch)': half inch
+  '(?:size|grab) handles?': sizing handle
+  'hard[- ]wired': hardwired
+  'hierarchical menus?': submenu
+  'hi-res': high-resolution
+  'lo-res': low-resolution
+  'iconiz(?:e|es|ed|ing)': minimize
+  'impact(?:ed|ing)': affect
+  'input(?:t)?(?:ed|ing)': enter
+  'inside of': inside
+  'Internet Protocol address(?:es)?': IP address
+  'right[- ]justif(?:y|ied)': right-aligned
+  'left[- ]justif(?:y|ied)': left-aligned
+  'labelled': labeled
+  'labelling': labeling
+  '(?:logon|log (?:into|onto))': sign in
+  'logoff': sign out
+  'in-line': inline
+  'imagemaps?': image map
+  'mathematic': mathematical
+  'multi-factor': multifactor
+  'multithread': multithreaded
+  'local area network connections?': network connection
+  'remote drives?': network drive
+  'null-terminating characters?': terminating null character
+  'pound signs?': number sign
+  'off of': off
+  'outside of': outside
+  '(?:open|beginning|left) parenthes[ie]s': opening parenthesis
+  '(?:close|ending|right) parenthes[ie]s': closing parenthesis
+  'permission records?': permissions
+  'plug-and-play': plug and play
+  'power cables?': power cord
+  '(?<!the )power(?:s|ed|ing)? (?:down|off)': turn off
+  '(?<!the )power(?:s|ed|ing)? up': turn on
+  'protect mode': protected mode
+  'ragged right': left-aligned
+  'reboot(?:s|ed|ing)?': restart
+  'undelete(?:s|d)?': restore
+  '(?:inverse video|invert video|reverse screen)': reverse video
+  'running foot': footer
+  'running head': header
+  'screened subnets?': perimeter network
+  'screenfuls?': screen
+  'spell[- ]?check(?:s|ed)?': check spelling
+  'systems software': system software
+  'top[- ]left': upper left
+  'top[- ]right': upper right
+  'towards': toward
+  'upwards': upward
+  'un(?:check|select)(?:s|ing)?': clear
+  'upsiz(?:e|es|ed|ing)': scale up
+  'useable': usable
+  'v-?mails?': voicemail
+  'World Wide Web Consortium': W3C
+  '(?:the )?World Wide Web(?! Consortium)': the web
+  'wifi': Wi-Fi
+  'Universal Plug and Play': UPnP
