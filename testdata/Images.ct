@@ -1,0 +1,8 @@
+$ cdf ${ROOTDIR}/fixtures/Images
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:1:Microsoft.AltText:Provide alt text for this image.
+test.md:5:1:Microsoft.AltText:Provide alt text for this image.
+test.md:7:1:Microsoft.AltText:Provide alt text for this image.
+test.md:13:8:Microsoft.Color:Don't convey information with color alone: 'the red button'.
+test.md:13:36:Microsoft.Color:Don't convey information with color alone: 'the green icon'.
+test.md:15:12:Microsoft.Color:Don't convey information with color alone: 'highlighted in red'.

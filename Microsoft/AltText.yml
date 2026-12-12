@@ -1,0 +1,9 @@
+extends: existence
+message: "Provide alt text for this image."
+link: 'https://learn.microsoft.com/en-us/style-guide/accessibility/graphics-design-media'
+nonword: true
+level: suggestion
+scope: raw
+tokens:
+  - '!\[\s*\]\('
+  - '<img\b(?![^>]*\balt=)[^>]*>'

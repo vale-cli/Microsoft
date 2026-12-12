@@ -1,0 +1,5 @@
+$ cdf ${ROOTDIR}/fixtures/SentenceCase
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:1:Microsoft.SentenceCase:Capitalize the first word of the sentence 'this...'.
+test.md:5:30:Microsoft.SentenceCase:Capitalize the first word of the sentence 'npm...'.
+test.md:11:3:Microsoft.SentenceCase:Capitalize the first word of the sentence 'a...'.

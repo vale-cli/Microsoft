@@ -22,3 +22,10 @@ test.md:23:6:Microsoft.Terms:Prefer 'inside' over 'inside of'.
 test.md:25:24:Microsoft.Terms:Prefer 'Wi-Fi' over 'wifi'.
 test.md:27:32:Microsoft.Terms:Prefer 'restore' over 'undelete'.
 test.md:29:23:Microsoft.Vocab:Verify your use of 'etc' with the A-Z word list.
+test.md:31:8:Microsoft.Terms:Prefer 'screenshot' over 'screen shot'.
+test.md:31:27:Microsoft.Terms:Prefer 'taskbar' over 'task bar'.
+test.md:31:45:Microsoft.Terms:Prefer 'online' over 'on-line'.
+test.md:33:5:Microsoft.Terms:Prefer 'front end' over 'frontend'.
+test.md:33:22:Microsoft.Terms:Prefer 'full screen' over 'fullscreen'.
+test.md:33:40:Microsoft.Terms:Prefer 'real time' over 'realtime'.
+test.md:33:61:Microsoft.Terms:Prefer 'namespace' over 'name space'.

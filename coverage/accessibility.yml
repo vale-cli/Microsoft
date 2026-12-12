@@ -1,6 +1,8 @@
 # Accessibility.yml
 writing-for-all-abilities: true
 
-colors-and-patterns-in-text-graphics-and-design: false
-alternative-text: false
+# Color.yml
+colors-and-patterns-in-text-graphics-and-design: true
+# AltText.yml
+alternative-text: true
 graphics-design-and-media: false

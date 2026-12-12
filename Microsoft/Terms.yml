@@ -197,3 +197,28 @@ swap:
   '(?:the )?World Wide Web(?! Consortium)': the web
   'wifi': Wi-Fi
   'Universal Plug and Play': UPnP
+  'book[- ]marks?': bookmark
+  'click[- ]streams?': clickstream
+  'hand[- ]shakes?': handshake
+  'meta[- ]files?': metafile
+  'mono[- ]spaced?': monospace
+  'name[- ]spaces?': namespace
+  'off-line': offline
+  'on-line': online
+  'play[- ]lists?': playlist
+  'screen[- ]shots?': screenshot
+  'slide[- ]shows?': slideshow
+  'task[- ]bars?': taskbar
+  'tool[- ]kits?': toolkit
+  'wire[- ]frames?': wireframe
+  'work[- ]groups?': workgroup
+  'work[- ]stations?': workstation
+  'frontends?': front end
+  'fullscreen': full screen
+  'realtime': real time
+  'videogames?': video game
+  'listbox(?:es)?': list box
+  'whitepapers?': white paper
+  'smartcards?': smart card
+  'pushbuttons?': push button
+  'workstyles?': work style

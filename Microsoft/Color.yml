@@ -1,0 +1,8 @@
+extends: existence
+message: "Don't convey information with color alone: '%s'."
+link: 'https://learn.microsoft.com/en-us/style-guide/accessibility/colors-patterns-text-graphics-design'
+ignorecase: true
+level: suggestion
+tokens:
+  - 'the (?:red|green|blue|yellow|orange|purple|gr[ae]y) (?:button|icon|text|item|link|box|field|line|area|row|cell|column|dot|circle|square|arrow|bar|value|entry)s?'
+  - '(?:shown|highlighted|marked|displayed|colored|appears?|indicated) in (?:red|green|blue|yellow|orange|purple|gr[ae]y)'

@@ -84,7 +84,7 @@ bluetooth: false
 blu-ray-disk: false
 board: false
 bold: true #Terms.yml
-bookmark: false
+bookmark: true #Terms.yml
 boolean: false
 boot: false
 bot: true #Terms.yml
@@ -128,7 +128,7 @@ child-folder: true #Discouraged.yml
 choose: false
 clear: false
 click: false
-clickstream: false
+clickstream: true #Terms.yml
 clickthrough: false
 client: false
 client-side: false
@@ -304,8 +304,8 @@ frameset: false
 freeze-frozen: false
 friendly-name: true #Terms.yml
 from-vs-on: false
-front-end: false
-full-screen: false
+front-end: true #Terms.yml
+full-screen: true #Terms.yml
 function: false
 
 # G
@@ -336,7 +336,7 @@ hack-hacker: false
 half-inch: true #Terms.yml
 handheld-handheld-device: false
 handle: true #Terms.yml
-handshake: false
+handshake: true #Terms.yml
 hang: false
 hard-copy: true #Discouraged.yml
 hard-drive: false
@@ -459,7 +459,7 @@ like: false
 line: false
 line-of-business: false
 link: false
-list-box: false
+list-box: true #Terms.yml
 load: false
 lock: false
 lock-up: false
@@ -494,7 +494,7 @@ memory: false
 memory-resident: false
 menu-item: false
 message: false
-metafile: false
+metafile: true #Terms.yml
 micro: false
 microprocessor: false
 microsoft: false
@@ -511,7 +511,7 @@ mission-critical: false
 mixed-reality: false
 mobile-device-mobile-phone: false #Terms.yml
 monitor: false
-monospace: false
+monospace: true #Terms.yml
 more-than-vs-over: false
 mouse: false
 mouse-over: true #Terms.yml
@@ -527,7 +527,7 @@ multithreaded: true #Terms.yml
 
 # N
 n: false
-namespace: false
+namespace: true #Terms.yml
 nanosecond: false
 native-language: false
 natural-user-interface-nui: false
@@ -556,14 +556,14 @@ numeric: true #Terms.yml
 object: false
 obsolete: true #Discouraged.yml
 of: true #Terms.yml
-offline: false
+offline: true #Terms.yml
 off-premises-on-premises: false
 ok-okay: true #Terms.yml
 on: false
 on-the-fly: false
 onboarding: false
 once: false
-online: false
+online: true #Terms.yml
 online-services: false
 on-screen: false
 on-screen-keyboard: false
@@ -609,7 +609,7 @@ placeholder: false
 plaintext-plain-text: false
 platform: false
 platform-as-a-service: false
-playlist: false
+playlist: true #Terms.yml
 please: false
 plug-and-play: true #Terms.yml
 plug-in: false
@@ -642,7 +642,7 @@ protected-mode: true #Terms.yml
 public-cloud: false
 pull-down: true #Discouraged.yml
 purge: false
-push-button: false
+push-button: true #Terms.yml
 
 # Q
 quality-high-quality: false
@@ -656,7 +656,7 @@ range-selection: true #Discouraged.yml
 re: false
 read-only: false
 read-write-read-write-permission: true #Terms.yml
-real-time: false
+real-time: true #Terms.yml
 reboot: true #Terms.yml
 recommended: false
 recycle-bin: false
@@ -694,7 +694,7 @@ scan-line: false
 screen: true #Terms.yml
 screen-resolution: false
 screened-subnet: true #Terms.yml
-screenshot: false
+screenshot: true #Terms.yml
 script-scriptlet: false
 scroll: false
 scroll-bar-scroll-arrow-scroll-box: false
@@ -723,9 +723,9 @@ site-map: false
 size-resize: false
 sleep: false
 slider: false
-slideshow: false
+slideshow: true #Terms.yml
 small-caps: false #AMPM.yml
-smart-card: false
+smart-card: true #Terms.yml
 smartphone: true #Terms.yml
 snap-in: false
 social-chatbot: false
@@ -773,7 +773,7 @@ table-of-contents: false
 tablet: false
 tap-double-tap-tap-and-hold: false
 target-drive-target-file: false
-taskbar: false
+taskbar: true #Terms.yml
 terabyte: false #Terms.yml
 terminate: false
 text-text-message: false
@@ -789,7 +789,7 @@ to-do: false
 toggle: false
 tone: false
 tool: false
-toolkit: false
+toolkit: true #Terms.yml
 top-left-top-right: true #Terms.yml
 top-level-folder: false
 touchpad: false
@@ -838,7 +838,7 @@ video-call-videoconference: true #Terms.yml
 video-card: true #Terms.yml
 video-display: true #Discouraged.yml
 video-driver: true #Terms.yml
-video-game: false
+video-game: true #Terms.yml
 virtual: false
 virtual-agent: false
 virtualize: false
@@ -858,7 +858,7 @@ web-services: false
 where: false
 while: false
 white-hat-hacker: false
-white-paper: false
+white-paper: true #Terms.yml
 white-space: false
 whitelist: false
 who-vs-that: false
@@ -868,16 +868,16 @@ window: false
 windows-windows-based: false
 windows-7-windows-8-windows-10: false
 windows-explorer: false
-wireframe: false
+wireframe: true #Terms.yml
 wireless: false
 wizard: false
 word-processing: true #Discouraged.yml
 wordwrap-wordwrapping: true #Discouraged.yml
 work-area-workspace: false
-work-style: false
-workgroup: false
+work-style: true #Terms.yml
+workgroup: true #Terms.yml
 working-memory: false
-workstation: false
+workstation: true #Terms.yml
 worldwide-vs-international: false
 write-only: false
 write-protect-write-protected: false

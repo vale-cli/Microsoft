@@ -27,3 +27,9 @@ The Wi-Fi is down, but wifi was fine.
 Use the restart command; don't undelete anything.
 
 The function returns, etc.
+
+Take a screen shot of the task bar, then go on-line.
+
+The frontend runs in fullscreen with a realtime view of the name space.
+
+Open the namespace and save a screenshot.

@@ -1,6 +1,7 @@
 # Headings.yml
 sentence-style-capitalization: true
 
-capitalize-the-first-word: false
+# SentenceCase.yml
+capitalize-the-first-word: true
 # Uppercase.yml
 uppercase-for-emphasis: true

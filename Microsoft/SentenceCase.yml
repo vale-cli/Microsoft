@@ -1,0 +1,9 @@
+extends: existence
+message: "Capitalize the first word of the sentence '%s...'."
+link: 'https://learn.microsoft.com/en-us/style-guide/capitalization'
+nonword: true
+level: suggestion
+scope: sentence
+tokens:
+  # A word with a capital later on, such as iOS or macOS, is a name.
+  - '\A[a-z](?![\w-]*[A-Z])[\w-]*'
