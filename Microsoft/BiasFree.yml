@@ -3,7 +3,6 @@ message: "Consider '%s' instead of '%s'."
 link: https://learn.microsoft.com/en-us/style-guide/bias-free-communication
 level: warning
 ignorecase: true
-capitalize: true
 action:
   name: replace
 # Culturally sensitive terms; see GenderBias.yml for gendered terms.
@@ -17,3 +16,5 @@ swap:
   'black[- ]?lists': blocklists
   'white[- ]?list': allowlist
   'white[- ]?lists': allowlists
+  doorman: concierge
+  doormen: concierges

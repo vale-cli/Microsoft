@@ -3,7 +3,6 @@ message: "Use '%s' instead of '%s'."
 link: https://learn.microsoft.com/en-us/style-guide/word-choice/use-contractions
 level: error
 ignorecase: true
-capitalize: true
 action:
   name: replace
 swap:

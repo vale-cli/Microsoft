@@ -3,7 +3,6 @@ message: "Consider using '%s' instead of the jargon '%s'."
 link: https://learn.microsoft.com/en-us/style-guide/word-choice/avoid-jargon
 level: suggestion
 ignorecase: true
-capitalize: true
 action:
   name: replace
 swap:

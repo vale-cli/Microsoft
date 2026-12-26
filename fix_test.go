@@ -22,14 +22,14 @@ func TestFixes(t *testing.T) {
 		{"RangeTime", "Open 10 AM-2 PM daily.", "Open 10 AM to 2 PM daily."},
 		{"RangeTime", "Open 10 AM – 2 PM, a well-known slot, or 5 PM.", "Open 10 AM to 2 PM, a well-known slot, or 5 PM."},
 		{"GenderBias", "Two firemen met.", "Two firefighters met."},
-		{"Terms", "Screen shots help.", "Screenshots help."},
+		{"Terms", "The screen shots help.", "The screenshots help."},
 		{"Terms", "They rebooted it.", "They restarted it."},
 		{"Terms", "It is okay.", "It is OK."},
 		{"TermsAsWritten", "Open 24/7 here.", "Open every day here."},
 		{"TermsAsWritten", "It is in the DMZ now.", "It is in the perimeter network now."},
 		{"VersionRange", "Use version 3 or higher.", "Use version 3 or later."},
-		{"Terms", "Deinstall the app.", "Remove the app."},
-		{"Terms", "Hit Enter to save.", "Select Enter to save."},
+		{"Terms", "Then deinstall the app.", "Then remove the app."},
+		{"Terms", "Then hit Enter to save.", "Then select Enter to save."},
 		{"TermsAsWritten", "Type a zip code.", "Type a ZIP Code."},
 	}
 

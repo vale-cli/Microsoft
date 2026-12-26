@@ -1,23 +1,23 @@
 $ cdf ${ROOTDIR}/fixtures/WordForms
 $ vale --output=line --sort --normalize --relative --no-global --no-exit .
-test.md:1:1:Microsoft.Terms:Prefer 'Clear' or 'Cancel the selection of' over 'Deselect'.
+test.md:1:1:Microsoft.Terms:Prefer 'clear' or 'cancel the selection of' over 'Deselect'.
 test.md:1:24:Microsoft.Terms:Prefer 'remove' over 'deinstall'.
-test.md:3:1:Microsoft.Terms:Prefer 'Select' over 'Hit'.
+test.md:3:1:Microsoft.Terms:Prefer 'select' over 'Hit'.
 test.md:3:16:Microsoft.Terms:Prefer 'select' over 'hit'.
-test.md:5:1:Microsoft.Terms:Prefer 'Host names' over 'Hostnames'.
+test.md:5:1:Microsoft.Terms:Prefer 'host names' over 'Hostnames'.
 test.md:5:16:Microsoft.Terms:Prefer 'pop-up' over 'popup'.
 test.md:5:30:Microsoft.Terms:Prefer 'time stamp' over 'timestamp'.
 test.md:5:46:Microsoft.Terms:Prefer 'timeout' over 'time-out'.
 test.md:7:3:Microsoft.Terms:Prefer 'mission-critical' over 'mission critical'.
 test.md:7:21:Microsoft.Terms:Prefer 'turnkey' over 'turn-key'.
 test.md:7:30:Microsoft.Terms:Prefer 'snap-in' over 'snapin'.
-test.md:9:1:Microsoft.Terms:Prefer 'Incoming' over 'Inbound'.
+test.md:9:1:Microsoft.Terms:Prefer 'incoming' over 'Inbound'.
 test.md:9:21:Microsoft.Terms:Prefer 'phone number' over 'telephone number'.
-test.md:11:1:Microsoft.Terms:Prefer 'Right-click' over 'Right click'.
+test.md:11:1:Microsoft.Terms:Prefer 'right-click' over 'Right click'.
 test.md:11:25:Microsoft.Terms:Prefer 'shut down' over 'shutdown'.
 test.md:13:3:Microsoft.TermsAsWritten:Prefer 'ZIP Code' over 'Zip code'.
 test.md:13:18:Microsoft.TermsAsWritten:Prefer 'ZIP Code' over 'zip code'.
-test.md:15:1:Microsoft.BiasFree:Consider 'Blocklists' instead of 'Blacklists'.
+test.md:15:1:Microsoft.BiasFree:Consider 'blocklists' instead of 'Blacklists'.
 test.md:15:16:Microsoft.BiasFree:Consider 'allowlists' instead of 'white-lists'.
 test.md:17:4:Microsoft.Discouraged:Don't use 'illegal character'. See the A-Z word list for details.
 test.md:17:27:Microsoft.Discouraged:Don't use 'legacy version'. See the A-Z word list for details.

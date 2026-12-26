@@ -2,7 +2,6 @@ extends: substitution
 message: "Consider using '%s' instead of '%s'."
 link: https://learn.microsoft.com/en-us/style-guide/bias-free-communication
 ignorecase: true
-capitalize: true
 level: error
 action:
   name: replace
@@ -18,8 +17,9 @@ swap:
   chair(?:men|women): chairs
   camera(?:man|woman): camera operator
   camera(?:men|women): camera operators
-  door(?:man|woman): concierge
-  door(?:men|women): concierges
+  # "doorman" is a warning, in BiasFree.yml.
+  doorwoman: concierge
+  doorwomen: concierges
   draft(?:man|woman): drafter
   draft(?:men|women): drafters
   fire(?:man|woman): firefighter

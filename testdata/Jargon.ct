@@ -1,5 +1,5 @@
 $ cdf ${ROOTDIR}/fixtures/Jargon
 $ vale --output=line --sort --normalize --relative --no-global --no-exit .
-test.md:3:1:Microsoft.Jargon:Consider using 'Group' instead of the jargon 'Bucketize'.
+test.md:3:1:Microsoft.Jargon:Consider using 'group' instead of the jargon 'Bucketize'.
 test.md:5:10:Microsoft.Jargon:Consider using 'symbol' instead of the jargon 'glyph'.
-test.md:7:1:Microsoft.Jargon:Consider using 'Take advantage of' instead of the jargon 'Leverage'.
+test.md:7:1:Microsoft.Jargon:Consider using 'take advantage of' instead of the jargon 'Leverage'.

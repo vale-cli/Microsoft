@@ -59,3 +59,15 @@ jobs:
 
       - name: Integration
         run: vale README.md
+
+      # Oldest first. A key or scope that an older Vale rejects stops every run
+      # that uses the style, so each fixture has to load on both.
+      - name: Older Vales
+        run: |
+          for v in 2.30.0 3.16.0; do
+            wget -q "https://github.com/errata-ai/vale/releases/download/v${v}/vale_${v}_Linux_64-bit.tar.gz"
+            mkdir "old-$v" && tar -xzf "vale_${v}_Linux_64-bit.tar.gz" -C "old-$v"
+            for d in fixtures/*/; do
+              (cd "$d" && "$GITHUB_WORKSPACE/old-$v/vale" --no-exit . > /dev/null) || exit 1
+            done
+          done

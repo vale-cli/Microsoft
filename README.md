@@ -18,7 +18,36 @@ Packages = Microsoft
 BasedOnStyles = Vale, Microsoft
 ```
 
-See [Packages](https://vale.sh/hub/microsoft/) for more information.
+See [Packages](https://docs.vale.sh/keys/packages) for more information.
+
+## Customizing
+
+Browse every rule in the [style explorer](https://vale.sh/explorer/microsoft). To fit the style to your project:
+
+- **Switch a rule off, or change its level**, in [your `.vale.ini`](https://docs.vale.sh/topics/styles#switching-rules-on):
+
+  ```ini
+  [*.md]
+  BasedOnStyles = Vale, Microsoft
+
+  Microsoft.Passive = NO
+  Microsoft.Headings = suggestion
+  ```
+
+- **Accept your own names and terms** with a [vocabulary](https://docs.vale.sh/keys/vocabularies). Every rule treats its entries as exceptions.
+
+- **Change what a rule matches** by [extending it](https://docs.vale.sh/topics/styles#extending-another-rule) in a style of your own, then switching the original off. This needs Vale 3.20.0 or later:
+
+  ```yaml
+  # styles/House/Terms.yml
+  extends: Microsoft.Terms
+  swap-:
+    - reboot
+  ```
+
+- **Decide when to take an update** by [pinning a release](https://docs.vale.sh/guides/stable-builds#pin-your-packages). A new release can add warnings and suggestions.
+
+For general-purpose rules to build a style from, see [Std](https://vale.sh/explorer/std).
 
 ## Repository structure
 
@@ -65,17 +94,17 @@ under `capitalization.yml`, and listing them again would double-count.
 
 | Check | Implementations |
 |:---:|:---|
-| [`existence`](https://vale.sh/docs/checks/existence) | [`AMPM.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/AMPM.yml), [`Accessibility.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Accessibility.yml), [`Adverbs.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Adverbs.yml), [`Auto.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Auto.yml), [`Avoid.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Avoid.yml), [`Dashes.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Dashes.yml), [`DateFormat.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/DateFormat.yml), [`DateNumbers.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/DateNumbers.yml), [`DateOrder.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/DateOrder.yml), [`Ellipses.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Ellipses.yml), [`ExclamationPoints.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/ExclamationPoints.yml), [`FirstPerson.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/FirstPerson.yml), [`Gender.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Gender.yml), [`GeneralURL.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/GeneralURL.yml), [`HeadingAcronyms.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/HeadingAcronyms.yml), [`HeadingColons.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/HeadingColons.yml), [`HeadingPunctuation.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/HeadingPunctuation.yml), [`Hyphens.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Hyphens.yml), [`Negative.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Negative.yml), [`Ordinal.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Ordinal.yml), [`OxfordComma.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/OxfordComma.yml), [`Passive.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Passive.yml), [`Percentages.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Percentages.yml), [`Plurals.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Plurals.yml), [`QuestionMarks.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/QuestionMarks.yml), [`Quotes.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Quotes.yml), [`RangeTime.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/RangeTime.yml), [`Semicolon.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Semicolon.yml), [`Spacing.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Spacing.yml), [`Suspended.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Suspended.yml), [`UIVerbs.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/UIVerbs.yml), [`Units.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Units.yml), [`Uppercase.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Uppercase.yml), [`Vocab.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Vocab.yml), [`We.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/We.yml) |
-| [`substitution`](https://vale.sh/docs/checks/substitution) | [`BiasFree.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/BiasFree.yml), [`Contractions.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Contractions.yml), [`Foreign.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Foreign.yml), [`GenderBias.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/GenderBias.yml), [`Jargon.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Jargon.yml), [`Militaristic.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Militaristic.yml), [`Terms.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Terms.yml), [`URLFormat.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/URLFormat.yml), [`Wordiness.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Wordiness.yml) |
-| [`occurrence`](https://vale.sh/docs/checks/occurrence) | [`SentenceLength.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/SentenceLength.yml) |
-| [`repetition`](https://vale.sh/docs/checks/repetition) | N/A |
-| [`consistency`](https://vale.sh/docs/checks/consistency) | N/A |
-| [`capitalization`](https://vale.sh/docs/checks/capitalization) | [`Headings.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Headings.yml) |
-| [`conditional`](https://vale.sh/docs/checks/conditional) | [`Acronyms.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Acronyms.yml) |
-| [`metric`](https://vale.sh/docs/checks/metric) | N/A |
-| [`spelling`](https://vale.sh/docs/checks/spelling) | N/A |
-| [`sequence`](https://vale.sh/docs/checks/sequence) | N/A |
-| [`script`](https://vale.sh/docs/checks/script) | N/A |
-| [`readability`](https://vale.sh/docs/checks/readability) | N/A |
+| [`existence`](https://docs.vale.sh/checks/existence) | [`AMPM.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/AMPM.yml), [`Accessibility.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Accessibility.yml), [`Adverbs.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Adverbs.yml), [`Auto.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Auto.yml), [`Avoid.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Avoid.yml), [`Dashes.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Dashes.yml), [`DateFormat.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/DateFormat.yml), [`DateNumbers.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/DateNumbers.yml), [`DateOrder.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/DateOrder.yml), [`Ellipses.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Ellipses.yml), [`ExclamationPoints.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/ExclamationPoints.yml), [`FirstPerson.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/FirstPerson.yml), [`Gender.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Gender.yml), [`GeneralURL.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/GeneralURL.yml), [`HeadingAcronyms.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/HeadingAcronyms.yml), [`HeadingColons.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/HeadingColons.yml), [`HeadingPunctuation.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/HeadingPunctuation.yml), [`Hyphens.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Hyphens.yml), [`Negative.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Negative.yml), [`Ordinal.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Ordinal.yml), [`OxfordComma.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/OxfordComma.yml), [`Passive.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Passive.yml), [`Percentages.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Percentages.yml), [`Plurals.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Plurals.yml), [`QuestionMarks.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/QuestionMarks.yml), [`Quotes.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Quotes.yml), [`RangeTime.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/RangeTime.yml), [`Semicolon.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Semicolon.yml), [`Spacing.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Spacing.yml), [`Suspended.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Suspended.yml), [`UIVerbs.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/UIVerbs.yml), [`Units.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Units.yml), [`Uppercase.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Uppercase.yml), [`Vocab.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Vocab.yml), [`We.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/We.yml) |
+| [`substitution`](https://docs.vale.sh/checks/substitution) | [`BiasFree.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/BiasFree.yml), [`Contractions.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Contractions.yml), [`Foreign.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Foreign.yml), [`GenderBias.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/GenderBias.yml), [`Jargon.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Jargon.yml), [`Militaristic.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Militaristic.yml), [`Terms.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Terms.yml), [`URLFormat.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/URLFormat.yml), [`Wordiness.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Wordiness.yml) |
+| [`occurrence`](https://docs.vale.sh/checks/occurrence) | [`SentenceLength.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/SentenceLength.yml) |
+| [`repetition`](https://docs.vale.sh/checks/repetition) | N/A |
+| [`consistency`](https://docs.vale.sh/checks/consistency) | N/A |
+| [`capitalization`](https://docs.vale.sh/checks/capitalization) | [`Headings.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Headings.yml) |
+| [`conditional`](https://docs.vale.sh/checks/conditional) | [`Acronyms.yml`](https://github.com/vale-cli/Microsoft/blob/master/Microsoft/Acronyms.yml) |
+| [`metric`](https://docs.vale.sh/checks/metric) | N/A |
+| [`spelling`](https://docs.vale.sh/checks/spelling) | N/A |
+| [`sequence`](https://docs.vale.sh/checks/sequence) | N/A |
+| [`script`](https://docs.vale.sh/checks/script) | N/A |
+| [`readability`](https://docs.vale.sh/checks/readability) | N/A |
 
 
