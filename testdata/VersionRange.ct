@@ -1,0 +1,7 @@
+$ cdf ${ROOTDIR}/fixtures/VersionRange
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:1:19:Microsoft.VersionRange:Use 'later' instead of 'higher' for a range of versions.
+test.md:3:15:Microsoft.VersionRange:Use 'earlier' instead of 'below' for a range of versions.
+test.md:6:1:Microsoft.VersionRange:Use 'later' instead of 'newer' for a range of versions.
+test.md:8:24:Microsoft.VersionRange:Use 'later' instead of 'above' for a range of versions.
+test.md:10:21:Microsoft.VersionRange:Use 'earlier' instead of 'older' for a range of versions.

@@ -73,7 +73,7 @@ billion-b: false
 bio: false
 bitmap: true #Terms.yml
 bits-per-second: false
-black-box: false
+black-box: true #Discouraged.yml
 black-hat-hacker: false
 blacklist: false
 blade: false
@@ -97,7 +97,7 @@ broadcast: true #Terms.yml
 browse: false
 bug-fix: true #Vocab.yml
 build: false
-bulk: false
+bulk: true #Vocab.yml
 button: true #Terms.yml
 by: false
 
@@ -115,7 +115,7 @@ carry-out-vs-run: false
 cascading-style-sheet-css: true #Acronyms.yml
 catalog: true #Terms.yml
 category-axis: true
-cell-phone-cellular-phone: false
+cell-phone-cellular-phone: true #Discouraged.yml
 cellular: true #Discouraged.yml
 center-on: true #Terms.yml
 character-set: false
@@ -129,7 +129,7 @@ choose: false
 clear: false
 click: false
 clickstream: true #Terms.yml
-clickthrough: false
+clickthrough: true #Terms.yml
 client: false
 client-side: false
 client-server: false
@@ -186,12 +186,12 @@ deceptive-software: false
 decrement: false
 default: false
 defragment: true #Terms.yml
-deinstall: false
+deinstall: true #Terms.yml
 delete: false
 demilitarized-zone-dmz: false
 deprecated: false
 depress-depressed: false
-deselect: false
+deselect: true #Terms.yml
 desktop: false
 destination: false
 destination-drive-destination-file: true #Terms.yml
@@ -201,7 +201,7 @@ devops: false
 dialog-box-dialog-dialogue: true #Terms.yml
 dial-up: true #Terms.yml
 different: true #Terms.yml
-dimmed: false
+dimmed: true #Vocab.yml
 direction-keys: false
 directory: false
 disable-disabled: true #Accessibility.yml
@@ -232,7 +232,7 @@ dynamic-service-capacity: false
 
 # E
 eg: true #Foreign.yml
-earlier: false
+earlier: true #VersionRange.yml
 e-book: true #Terms.yml
 e-commerce: true #Terms.yml
 e-discovery: true #Terms.yml
@@ -257,7 +257,7 @@ entry-field: false
 environment-variable: true #Terms.yml
 erase: false
 e-sports: true #Terms.yml
-et-al: false
+et-al: true #Vocab.yml
 etc: true #Vocab.yml
 euro: true #Vocab.yml
 e-words: false
@@ -324,8 +324,8 @@ go-to: false
 graphic-graphics-graphical: false
 graphics-adapter: false
 gray-grayed-out: true #Terms.yml
-greater-better: false
-greylist: false
+greater-better: true #VersionRange.yml
+greylist: true #Terms.yml
 gridline: true #Terms.yml
 group-box: true #Terms.yml
 group-newsgroup: false
@@ -351,23 +351,23 @@ help: false
 he-she: true #Gender.yml, #Vocab.yml
 hexadecimal: false
 hierarchical-menu: true #Terms.yml
-higher: false
+higher: true #VersionRange.yml
 high-level-language-compiler: false
 high-quality: false
 high-resolution: true #Terms.yml
 hint: false
-hit: false
+hit: true #Terms.yml
 home-directory: false
 home-home-page: false
 honeypot: false
-host-name: false
+host-name: true #Terms.yml
 hosted-service: false
 hosting-provider: true #Terms.yml
 hot-key: false
 hot-link: true #Discouraged.yml
 hot-spot-hotspot: false
 hover-over-hovering: false
-how-how-to: false
+how-how-to: true #Discouraged.yml
 html: true #Acronyms.yml
 http-https: false #Acronyms.yml
 hybrid-cloud:  false
@@ -378,12 +378,12 @@ icon: false
 iconize: true #Terms.yml
 ie: true #Foreign.yml
 if-vs-whether-vs-when: false
-illegal: false
+illegal: true #Discouraged.yml
 image-map: true #Terms.yml
 imbed: false
 impact: true #Terms.yml
 inactive-inactive-state: false
-inbound: false
+inbound: true #Terms.yml
 incoming-outgoing: false
 increment: false
 indent-outdent: false
@@ -399,7 +399,7 @@ insecure: false
 inside: true #Terms.yml
 install: false
 instant-message-im: false
-instantiate: false
+instantiate: true #Vocab.yml
 insure-assure-ensure: true #Vocab.yml
 intelligence-intelligent-technology: false
 interface: true #Vocab.yml
@@ -440,7 +440,7 @@ knowledge-base: false
 # L
 labeled-labeling: true #Terms.yml
 laptop: false
-later: false
+later: true #VersionRange.yml
 launch: false
 lay-out-laid-out-layout: false
 leading: false
@@ -449,7 +449,7 @@ left-leftmost-left-hand: true #Discouraged.yml
 left-align-left-aligned: false
 left-justify-left-justified: true #Terms.yml
 left-mouse-button: false
-legacy: false
+legacy: true #Discouraged.yml
 legal: false
 less-vs-fewer-vs-under: false
 let-lets: false
@@ -462,9 +462,9 @@ link: false
 list-box: true #Terms.yml
 load: false
 lock: false
-lock-up: false
+lock-up: true #Discouraged.yml
 log-on-log-off: true #Terms.yml
-lower: false
+lower: true #VersionRange.yml
 lower-left-lower-right: false
 lowercase: true #Terms.yml
 low-resolution: true #Terms.yml
@@ -507,7 +507,7 @@ million-m: false
 minimize-button-minimize: true #Terms.yml
 minus-sign: false
 mip-mapping: false
-mission-critical: false
+mission-critical: true #Terms.yml
 mixed-reality: false
 mobile-device-mobile-phone: false #Terms.yml
 monitor: false
@@ -542,7 +542,7 @@ network-drive: true #Terms.yml
 newsreader: false
 non: false
 nonadjacent-selection: false
-noncontiguous-selection: false
+noncontiguous-selection: true #Terms.yml
 nonprintable-nonprinting: true #Terms.yml
 normal-normally: false
 notification: false
@@ -599,7 +599,7 @@ perimeter-network: false
 peripheral: false
 permissions: true #Terms.yml
 personal-digital-assistant: true #Terms.yml
-phone: false #Terms.yml
+phone: true #Terms.yml
 photo: false
 pin-unpin: false
 pinch: false
@@ -610,7 +610,7 @@ plaintext-plain-text: false
 platform: false
 platform-as-a-service: false
 playlist: true #Terms.yml
-please: false
+please: true #Vocab.yml
 plug-and-play: true #Terms.yml
 plug-in: false
 plus-sign: false
@@ -649,7 +649,7 @@ quality-high-quality: false
 quit: false
 
 # R
-radio-button: false
+radio-button: true #Vocab.yml
 ragged-right: true #Terms.yml
 ram: false #Acronyms.yml
 range-selection: true #Discouraged.yml
@@ -675,7 +675,7 @@ right-rightmost-right-hand: true #Discouraged.yml
 right-align-right-aligned: false
 right-justify-right-justified: false
 right-mouse-button: false
-right-click: false
+right-click: true #Terms.yml
 rights: false
 rom: false
 roman: false
@@ -687,7 +687,7 @@ runs-vs-runs-on: false
 runtime: false
 
 # S
-s-es: false
+s-es: true #Plurals.yml
 sample-vs-preview: false #Vocab.yml
 save: false
 scan-line: false
@@ -714,9 +714,9 @@ shell: false
 ship: false
 shortcut-shortcut-menu: false
 should-vs-must: true #Terms.yml
-shut-down-shutdown: false
+shut-down-shutdown: true #Terms.yml
 sign-in-sign-out: true #Vocab.yml
-simply: false
+simply: true #Discouraged.yml
 single-sign-on-sso: false
 site: false
 site-map: false
@@ -727,12 +727,12 @@ slideshow: true #Terms.yml
 small-caps: false #AMPM.yml
 smart-card: true #Terms.yml
 smartphone: true #Terms.yml
-snap-in: false
+snap-in: true #Terms.yml
 social-chatbot: false
-soft-copy: false
+soft-copy: true #Discouraged.yml
 software-as-a-service-saas: false
 software-plus-services: true #Discouraged.yml
-sorry: false
+sorry: true #Vocab.yml
 spam: false
 specification: true #Terms.yml
 spell-checker: true #Terms.yml
@@ -775,15 +775,15 @@ tap-double-tap-tap-and-hold: false
 target-drive-target-file: false
 taskbar: true #Terms.yml
 terabyte: false #Terms.yml
-terminate: false
+terminate: true #Vocab.yml
 text-text-message: false
 text-box: false
-thanks-thank-you: false
+thanks-thank-you: true #Vocab.yml
 that-vs-which: false
 thousand-k: false
 tile-live-tile: false
-time-out: false
-time-stamp: false
+time-out: true #Terms.yml
+time-stamp: true #Terms.yml
 toast: false
 to-do: false
 toggle: false
@@ -799,7 +799,7 @@ trackball: false
 trailing: false
 trojan-horse-trojan: false
 turn-on-turn-off: false
-turnkey: false
+turnkey: true #Terms.yml
 type: false
 
 # U
@@ -860,7 +860,7 @@ while: false
 white-hat-hacker: false
 white-paper: true #Terms.yml
 white-space: false
-whitelist: false
+whitelist: true #BiasFree.yml
 who-vs-that: false
 wi-fi: true #Terms.yml
 wildcard-character: false
@@ -896,5 +896,5 @@ y-coordinate: false
 z: false
 z-axis: false
 zero-zeros: true #Terms.yml
-zip-code: false
+zip-code: true #TermsAsWritten.yml
 zoom-in-zoom-out: true #Discouraged.yml

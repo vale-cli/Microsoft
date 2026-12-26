@@ -34,3 +34,10 @@ tokens:
   - '(?:de|un)zoom(?:s|ed|ing)?'
   - 'video displays?'
   - 'search and replace'
+  - '(?:code|example|figure|image|list|section|steps?|table) below'
+  - 'black[- ]?box(?:es)?'
+  - 'how-tos'
+  - 'illegal (?:arguments?|characters?|names?|operations?|values?)'
+  - 'legacy (?:products?|releases?|versions?)'
+  - 'lock(?:s|ed)? up'
+  - simply

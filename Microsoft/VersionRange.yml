@@ -1,0 +1,12 @@
+extends: substitution
+message: "Use '%s' instead of '%s' for a range of versions."
+link: https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/l/later
+level: warning
+ignorecase: false
+action:
+  name: replace
+# Only after a version, since a percentage or a size does run higher or lower:
+# the word 'version', a platform's name, or a name and a dotted number.
+swap:
+  '(?<=\b(?:[Vv]ersions? v?|v|(?:Android|Chrome|Firefox|Go|iOS|Java|macOS|Node(?:\.js)?|PHP|Python|Ruby|Safari|Windows)\s)\d[\w.]*,?\s(?:or|and)\s)(?:above|greater|higher|newer|over|up|upward)\b': later
+  '(?<=\b(?:[Vv]ersions? v?|v|(?:Android|Chrome|Firefox|Go|iOS|Java|macOS|Node(?:\.js)?|PHP|Python|Ruby|Safari|Windows)\s)\d[\w.]*,?\s(?:or|and)\s)(?:below|lower|older|under)\b': earlier

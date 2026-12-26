@@ -14,5 +14,7 @@ swap:
   "12:00 noon": noon
   DMZ: perimeter network
   microsoft cloud: cloud
+  '(?-i:[Zz]ip code|ZIP code|Zip Code)': ZIP Code
+  '(?-i:[Zz]ip codes|ZIP codes|Zip Codes)': ZIP Codes
   microsoft recommends: we recommend
   '(?:the )?World Wide Web(?! Consortium)': the web

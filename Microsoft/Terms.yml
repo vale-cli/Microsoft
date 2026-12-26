@@ -8,7 +8,8 @@ capitalize: true
 action:
   name: replace
 swap:
-  "(?:agent|virtual assistant|intelligent personal assistant)": personal digital assistant
+  # 'Agent' is the guide's own term for an app that acts for a person.
+  "(?:virtual assistant|intelligent personal assistant)": agent
   "(?:assembler|machine language)": assembly language
   '(?:internet bot|web robot)': bot
   '(?:internet bots|web robots)': bots
@@ -304,3 +305,37 @@ swap:
   pushbuttons: push buttons
   workstyle: work style
   workstyles: work styles
+  deinstall: remove
+  deinstalls: removes
+  deinstalled: removed
+  deinstalling: removing
+  deselect: clear|cancel the selection of
+  deselects: clears|cancels the selection of
+  deselected: cleared|canceled the selection of
+  deselecting: clearing|canceling the selection of
+  graylist: greylist
+  graylists: greylists
+  graylisted: greylisted
+  graylisting: greylisting
+  'hit(?= (?:Enter|Return|Tab|Esc|Escape|Delete|Backspace|Ctrl|Alt|Shift|the \w+ key)\b)': select
+  hostname: host name
+  hostnames: host names
+  'inbound(?= (?:e-?mails?|messages?)\b)': incoming
+  'business critical': business-critical
+  'mission critical': mission-critical
+  noncontiguous selection: multiple selection
+  popup: pop-up
+  popups: pop-ups
+  'right click': right-click
+  'double click': double-click
+  '(?<=\bto )shutdown(?= (?:the|a|your|all)\b)': shut down
+  snapin: snap-in
+  snapins: snap-ins
+  telephone number: phone number
+  telephone numbers: phone numbers
+  'time-out': timeout
+  'time-outs': timeouts
+  timestamp: time stamp
+  timestamps: time stamps
+  'turn-key': turnkey
+  'click-through': clickthrough

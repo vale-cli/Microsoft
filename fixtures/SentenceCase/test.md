@@ -9,3 +9,9 @@ iOS and macOS are supported. npm installs the package.
 The value is 3. then the next sentence starts lowercase.
 
 - A list item that doesn't
+
+checkov:skip=CKV_K8S_21:the release sets the namespace
+
+nosemgrep: yaml.example.rule
+
+kics-scan disable=abc

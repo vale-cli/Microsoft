@@ -13,3 +13,7 @@ swap:
   'sanity check': quick check
   'spirit animal': role model
   hangs: stops responding
+  'black[- ]?list': blocklist
+  'black[- ]?lists': blocklists
+  'white[- ]?list': allowlist
+  'white[- ]?lists': allowlists

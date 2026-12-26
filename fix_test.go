@@ -27,6 +27,10 @@ func TestFixes(t *testing.T) {
 		{"Terms", "It is okay.", "It is OK."},
 		{"TermsAsWritten", "Open 24/7 here.", "Open every day here."},
 		{"TermsAsWritten", "It is in the DMZ now.", "It is in the perimeter network now."},
+		{"VersionRange", "Use version 3 or higher.", "Use version 3 or later."},
+		{"Terms", "Deinstall the app.", "Remove the app."},
+		{"Terms", "Hit Enter to save.", "Select Enter to save."},
+		{"TermsAsWritten", "Type a zip code.", "Type a ZIP Code."},
 	}
 
 	for _, c := range cases {
@@ -38,7 +42,7 @@ func TestFixes(t *testing.T) {
 			write(t, filepath.Join(dir, "test.md"), c.in+"\n")
 
 			var files map[string][]json.RawMessage
-			run(t, dir, &files, "--no-exit", "--output=JSON", "test.md")
+			run(t, dir, &files, "--no-global", "--no-exit", "--output=JSON", "test.md")
 			if len(files["test.md"]) != 1 {
 				t.Fatalf("expected 1 alert, got %d", len(files["test.md"]))
 			}

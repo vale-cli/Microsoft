@@ -4,7 +4,8 @@ link: 'https://learn.microsoft.com/en-us/style-guide'
 level: suggestion
 ignorecase: true
 tokens:
-  - above
+  # 'or above' after a version is VersionRange.yml.
+  - '(?<!\b(?:or|and) )above'
   - accessible
   - actionable
   - against
@@ -42,3 +43,12 @@ tokens:
   - 'find[- ]and[- ]replace'
   - 'euroland'
   - 'eurozone'
+  - 'bulk (?:add|copy|delete|edit|export|import|insert|update)s?'
+  - 'dimmed'
+  - 'et al'
+  - 'instantiat(?:e|es|ed|ing)'
+  - 'please'
+  - 'radio buttons?'
+  - 'sorry'
+  - 'terminat(?:e|es|ed|ing)(?!-)(?<!null-terminated)'
+  - 'thank you'
