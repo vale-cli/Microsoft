@@ -3,6 +3,7 @@ message: "Consider '%s' instead of '%s'."
 link: https://learn.microsoft.com/en-us/style-guide/militaristic-language
 level: suggestion
 ignorecase: true
+capitalize: true
 action:
   name: replace
 # The guide scopes its table to cybersecurity writing, so the generic verbs it

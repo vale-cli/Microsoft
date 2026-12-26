@@ -1,8 +1,8 @@
 $ cdf ${ROOTDIR}/fixtures/WordList
 $ vale --output=line --sort --normalize --relative --no-global --no-exit .
-test.md:3:1:Microsoft.Terms:Prefer 'restart' over 'Reboot'.
+test.md:3:1:Microsoft.Terms:Prefer 'Restart' over 'Reboot'.
 test.md:3:39:Microsoft.Terms:Prefer 'to the clipboard' over 'onto the clipboard'.
-test.md:5:1:Microsoft.Terms:Prefer 'the data is' over 'The data are'.
+test.md:5:1:Microsoft.Terms:Prefer 'The data is' over 'The data are'.
 test.md:5:26:Microsoft.Terms:Prefer 'database' over 'data base'.
 test.md:7:16:Microsoft.Terms:Prefer 'canceled' over 'cancelled'.
 test.md:7:46:Microsoft.Terms:Prefer 'labeled' over 'labelled'.
@@ -17,7 +17,7 @@ test.md:15:31:Microsoft.Discouraged:Don't use 'soft copy'. See the A-Z word list
 test.md:17:1:Microsoft.Discouraged:Don't use 'Cyber-security'. See the A-Z word list for details.
 test.md:19:9:Microsoft.Vocab:Verify your use of 'crashed' with the A-Z word list.
 test.md:19:34:Microsoft.Vocab:Verify your use of 'bug fix' with the A-Z word list.
-test.md:21:19:Microsoft.Terms:Prefer 'turn off' over 'Power off'.
+test.md:21:19:Microsoft.Terms:Prefer 'Turn off' over 'Power off'.
 test.md:23:6:Microsoft.Terms:Prefer 'inside' over 'inside of'.
 test.md:25:24:Microsoft.Terms:Prefer 'Wi-Fi' over 'wifi'.
 test.md:27:32:Microsoft.Terms:Prefer 'restore' over 'undelete'.

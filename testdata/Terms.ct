@@ -72,7 +72,7 @@ test.md:77:38:Microsoft.Terms:Prefer 'off-premises' over 'off-premise'.
 test.md:79:16:Microsoft.Terms:Prefer 'KB' over 'KByte'.
 test.md:79:45:Microsoft.TermsAsWritten:Prefer 'noon' over '12:00 noon'.
 test.md:79:59:Microsoft.TermsAsWritten:Prefer 'midnight' over '12:00 midnight'.
-test.md:81:1:Microsoft.Terms:Prefer 'double-click' over 'Double-click on'.
+test.md:81:1:Microsoft.Terms:Prefer 'Double-click' over 'Double-click on'.
 test.md:81:41:Microsoft.Terms:Prefer 'pointer' over 'insertion point'.
 test.md:83:14:Microsoft.Terms:Prefer 'hosting provider' over 'hoster'.
 test.md:83:31:Microsoft.Terms:Prefer 'pen' over 'stylus'.
@@ -80,7 +80,7 @@ test.md:83:46:Microsoft.Terms:Prefer 'numeric keypad' over 'numeric keyboard'.
 test.md:85:9:Microsoft.Terms:Prefer 'computer' over 'mobile computer'.
 test.md:85:28:Microsoft.Terms:Prefer 'phone' over 'wireless phone'.
 test.md:85:53:Microsoft.Terms:Prefer 'intelligent technology' over 'smart technology'.
-test.md:87:1:Microsoft.Terms:Prefer 'hover over' over 'Mouse over'.
+test.md:87:1:Microsoft.Terms:Prefer 'Hover over' over 'Mouse over'.
 test.md:89:6:Microsoft.Terms:Prefer 'a DLL' over 'an DLL'.
 test.md:89:22:Microsoft.Terms:Prefer 'an ISP' over 'a ISP'.
 test.md:89:39:Microsoft.Terms:Prefer 'an SQL' over 'a SQL'.

@@ -22,6 +22,7 @@ func TestFixes(t *testing.T) {
 		{"RangeTime", "Open 10 AM-2 PM daily.", "Open 10 AM to 2 PM daily."},
 		{"RangeTime", "Open 10 AM – 2 PM, a well-known slot, or 5 PM.", "Open 10 AM to 2 PM, a well-known slot, or 5 PM."},
 		{"GenderBias", "Two firemen met.", "Two firefighters met."},
+		{"GenderBias", "Firemen met.", "Firefighters met."},
 		{"Terms", "The screen shots help.", "The screenshots help."},
 		{"Terms", "They rebooted it.", "They restarted it."},
 		{"Terms", "It is okay.", "It is OK."},

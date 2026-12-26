@@ -4,6 +4,7 @@ message: "Prefer '%s' over '%s'."
 link: https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/a/adapter
 level: warning
 ignorecase: true
+capitalize: true
 action:
   name: replace
 swap:

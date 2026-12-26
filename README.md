@@ -18,6 +18,9 @@ Packages = Microsoft
 BasedOnStyles = Vale, Microsoft
 ```
 
+The style needs Vale 3.4.1 or later. From Vale 3.23.0, `vale sync` installs the
+newest release your Vale supports.
+
 See [Packages](https://docs.vale.sh/keys/packages) for more information.
 
 ## Customizing
