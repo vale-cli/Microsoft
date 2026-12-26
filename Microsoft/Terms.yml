@@ -4,21 +4,22 @@ message: "Prefer '%s' over '%s'."
 link: https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/a/adapter
 level: warning
 ignorecase: true
+capitalize: true
 action:
   name: replace
 swap:
   "(?:agent|virtual assistant|intelligent personal assistant)": personal digital assistant
   "(?:assembler|machine language)": assembly language
-  "(?:drive C:|drive C>|C: drive)": drive C
-  "(?:internet bot|web robot)s?": bot(s)
-  "(?:microsoft cloud|the cloud)": cloud
+  '(?:internet bot|web robot)': bot
+  '(?:internet bots|web robots)': bots
+  the cloud: cloud
   "(?:mobile|smart) ?phone": phone
-  "24/7": every day
   "audio(?:-| )book": audiobook
   "back(?:-| )light": backlight
   # The space is required: 'chatbot' is the preferred form, so an optional
   # space here made the rule flag its own suggestion.
-  "chat bots?": chatbot(s)
+  chat bot: chatbot
+  chat bots: chatbots
   "(?:display|graphics) driver": video driver
   "(?:okay|all right|alright)": OK
   "(?:video|display|graphics) adapter": video card
@@ -29,13 +30,11 @@ swap:
   "type style": font style
   "(?:bolded|boldfaced|boldface)": bold
   "(?:end-user license agreement|EULA)": Microsoft Software License Terms
-  "(?:microsoft recommends|it is recommended)": we recommend
+  it is recommended: we recommend
   "dialogue box": dialog box
   "maximize (?:box|icon)": Maximize button
   "minimize (?:box|icon)": Minimize button
   "(?:K byte|KByte)": KB
-  "12:00 midnight": midnight
-  "12:00 noon": noon
   adaptor: adapter
   administrate: administer
   afterwards: afterward
@@ -102,54 +101,89 @@ swap:
   zb: ZB
   zeroes: zeros
   'backtabs?': Shift+Tab
-  'weblogs?': blog
+  weblog: blog
+  weblogs: blogs
   'bottom[- ]left': lower left
   'bottom[- ]right': lower right
   'cancelled': canceled
   'cancelling': canceling
-  'catalogues?': catalog
-  '(?:centers?|centered|centering) around': center on
+  catalogue: catalog
+  catalogues: catalogs
+  center around: center on
+  centers around: centers on
+  centered around: centered on
+  centering around: centering on
   'onto the clipboard': to the clipboard
   '(?:c prompt|command-line prompt)': command prompt
   'context sensitive': context-sensitive
   'datum': data
   'the data are': the data is
   'databinding': data binding
-  'data bases?': database
-  'data centers?': datacenter
-  'data grams?': datagram
+  data base: database
+  data bases: databases
+  data center: datacenter
+  data centers: datacenters
+  data gram: datagram
+  data grams: datagrams
   'back space': backspace
-  'bit maps?': bitmap
-  'break points?': breakpoint
-  'codepoints?': code point
-  'end points?': endpoint
-  'defrag(?:s|ged|ging)?': defragment
+  bit map: bitmap
+  bit maps: bitmaps
+  break point: breakpoint
+  break points: breakpoints
+  codepoint: code point
+  codepoints: code points
+  end point: endpoint
+  end points: endpoints
+  defrag: defragment
+  defrags: defragments
+  defragged: defragmented
+  defragging: defragmenting
   'dialup': dial-up
-  'drive (?:specification|designator|designation)s?': drive name
-  'e-forms?': form
-  'imbed(?:s|ded|ding)?': embed
-  'environment strings?': environment variable
+  'drive (?:specification|designator|designation)': drive name
+  'drive (?:specification|designator|designation)s': drive names
+  'e-form': form
+  'e-forms': forms
+  imbed: embed
+  imbeds: embeds
+  imbedded: embedded
+  imbedding: embedding
+  environment string: environment variable
+  environment strings: environment variables
   'Far East': East Asia
   'far-left': leftmost
   'far-right': rightmost
-  'directory icons?': folder icon
-  'bottom running heads?': footer
-  'friendly names?': display name
-  'gamepads?': game pad
+  directory icon: folder icon
+  directory icons: folder icons
+  bottom running head: footer
+  bottom running heads: footers
+  friendly name: display name
+  friendly names: display names
+  gamepad: game pad
+  gamepads: game pads
   'gr[ae]yed[- ]out': not available
-  'grid lines?': gridline
-  'groupbox(?:es)?': group box
+  grid line: gridline
+  grid lines: gridlines
+  groupbox: group box
+  groupboxes: group boxes
   '(?:half an inch|one-half inch)': half inch
-  '(?:size|grab) handles?': sizing handle
+  '(?:size|grab) handle': sizing handle
+  '(?:size|grab) handles': sizing handles
   'hard[- ]wired': hardwired
-  'hierarchical menus?': submenu
+  hierarchical menu: submenu
+  hierarchical menus: submenus
   'hi-res': high-resolution
   'lo-res': low-resolution
-  'iconiz(?:e|es|ed|ing)': minimize
-  'impact(?:ed|ing)': affect
-  'input(?:t)?(?:ed|ing)': enter
+  iconize: minimize
+  iconizes: minimizes
+  iconized: minimized
+  iconizing: minimizing
+  impacted: affected
+  impacting: affecting
+  'inputt?ed': entered
+  'inputt?ing': entering
   'inside of': inside
-  'Internet Protocol address(?:es)?': IP address
+  'Internet Protocol address': IP address
+  'Internet Protocol addresses': IP addresses
   'right[- ]justif(?:y|ied)': right-aligned
   'left[- ]justif(?:y|ied)': left-aligned
   'labelled': labeled
@@ -157,68 +191,116 @@ swap:
   '(?:logon|log (?:into|onto))': sign in
   'logoff': sign out
   'in-line': inline
-  'imagemaps?': image map
+  imagemap: image map
+  imagemaps: image maps
   'mathematic': mathematical
   'multi-factor': multifactor
   'multithread': multithreaded
-  'local area network connections?': network connection
-  'remote drives?': network drive
-  'null-terminating characters?': terminating null character
-  'pound signs?': number sign
+  local area network connection: network connection
+  local area network connections: network connections
+  remote drive: network drive
+  remote drives: network drives
+  'null-terminating character': terminating null character
+  'null-terminating characters': terminating null characters
+  pound sign: number sign
+  pound signs: number signs
   'off of': off
   'outside of': outside
-  '(?:open|beginning|left) parenthes[ie]s': opening parenthesis
-  '(?:close|ending|right) parenthes[ie]s': closing parenthesis
+  '(?:open|beginning|left) parenthesis': opening parenthesis
+  '(?:open|beginning|left) parentheses': opening parentheses
+  '(?:close|ending|right) parenthesis': closing parenthesis
+  '(?:close|ending|right) parentheses': closing parentheses
   'permission records?': permissions
   'plug-and-play': plug and play
-  'power cables?': power cord
-  '(?<!the )power(?:s|ed|ing)? (?:down|off)': turn off
-  '(?<!the )power(?:s|ed|ing)? up': turn on
+  power cable: power cord
+  power cables: power cords
+  '(?<!the )power (?:down|off)': turn off
+  'powers (?:down|off)': turns off
+  'powered (?:down|off)': turned off
+  'powering (?:down|off)': turning off
+  '(?<!the )power up': turn on
+  powers up: turns on
+  powered up: turned on
+  powering up: turning on
   'protect mode': protected mode
   'ragged right': left-aligned
-  'reboot(?:s|ed|ing)?': restart
-  'undelete(?:s|d)?': restore
+  reboot: restart
+  reboots: restarts
+  rebooted: restarted
+  rebooting: restarting
+  undelete: restore
+  undeletes: restores
+  undeleted: restored
   '(?:inverse video|invert video|reverse screen)': reverse video
   'running foot': footer
   'running head': header
-  'screened subnets?': perimeter network
-  'screenfuls?': screen
-  'spell[- ]?check(?:s|ed)?': check spelling
+  screened subnet: perimeter network
+  screened subnets: perimeter networks
+  screenful: screen
+  screenfuls: screens
+  'spell[- ]?check': check spelling
+  'spell[- ]?checks': checks spelling
+  'spell[- ]?checked': checked spelling
   'systems software': system software
   'top[- ]left': upper left
   'top[- ]right': upper right
   'towards': toward
   'upwards': upward
-  'un(?:check|select)(?:s|ing)?': clear
-  'upsiz(?:e|es|ed|ing)': scale up
+  'un(?:check|select)': clear
+  'un(?:check|select)s': clears
+  'un(?:check|select)ing': clearing
+  upsize: scale up
+  upsizes: scales up
+  upsized: scaled up
+  upsizing: scaling up
   'useable': usable
-  'v-?mails?': voicemail
+  'v-?mail': voicemail
+  'v-?mails': voicemails
   'World Wide Web Consortium': W3C
-  '(?:the )?World Wide Web(?! Consortium)': the web
   'wifi': Wi-Fi
   'Universal Plug and Play': UPnP
-  'book[- ]marks?': bookmark
-  'click[- ]streams?': clickstream
-  'hand[- ]shakes?': handshake
-  'meta[- ]files?': metafile
+  'book[- ]mark': bookmark
+  'book[- ]marks': bookmarks
+  'click[- ]stream': clickstream
+  'click[- ]streams': clickstreams
+  'hand[- ]shake': handshake
+  'hand[- ]shakes': handshakes
+  'meta[- ]file': metafile
+  'meta[- ]files': metafiles
   'mono[- ]spaced?': monospace
-  'name[- ]spaces?': namespace
+  'name[- ]space': namespace
+  'name[- ]spaces': namespaces
   'off-line': offline
   'on-line': online
-  'play[- ]lists?': playlist
-  'screen[- ]shots?': screenshot
-  'slide[- ]shows?': slideshow
-  'task[- ]bars?': taskbar
-  'tool[- ]kits?': toolkit
-  'wire[- ]frames?': wireframe
-  'work[- ]groups?': workgroup
-  'work[- ]stations?': workstation
-  'frontends?': front end
+  'play[- ]list': playlist
+  'play[- ]lists': playlists
+  'screen[- ]shot': screenshot
+  'screen[- ]shots': screenshots
+  'slide[- ]show': slideshow
+  'slide[- ]shows': slideshows
+  'task[- ]bar': taskbar
+  'task[- ]bars': taskbars
+  'tool[- ]kit': toolkit
+  'tool[- ]kits': toolkits
+  'wire[- ]frame': wireframe
+  'wire[- ]frames': wireframes
+  'work[- ]group': workgroup
+  'work[- ]groups': workgroups
+  'work[- ]station': workstation
+  'work[- ]stations': workstations
+  frontend: front end
+  frontends: front ends
   'fullscreen': full screen
   'realtime': real time
-  'videogames?': video game
-  'listbox(?:es)?': list box
-  'whitepapers?': white paper
-  'smartcards?': smart card
-  'pushbuttons?': push button
-  'workstyles?': work style
+  videogame: video game
+  videogames: video games
+  listbox: list box
+  listboxes: list boxes
+  whitepaper: white paper
+  whitepapers: white papers
+  smartcard: smart card
+  smartcards: smart cards
+  pushbutton: push button
+  pushbuttons: push buttons
+  workstyle: work style
+  workstyles: work styles

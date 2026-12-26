@@ -2,6 +2,7 @@ extends: substitution
 message: "Use '%s' instead of '%s'."
 link: https://learn.microsoft.com/en-us/style-guide/word-choice/use-us-spelling-avoid-non-english-words
 ignorecase: true
+capitalize: true
 level: error
 nonword: true
 action:

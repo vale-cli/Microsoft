@@ -4,8 +4,10 @@ link: https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collectio
 ignorecase: true
 level: error
 action:
-  name: convert
+  name: edit
   params:
-    - simple
+    - regex
+    - '-'
+    - ''
 tokens:
   - 'auto-\w+'

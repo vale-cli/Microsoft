@@ -1,0 +1,18 @@
+# Terms with a capital or a digit wherever they appear, so the replacement is
+# used as written. Terms capitalizes the replacement of a capitalized term.
+extends: substitution
+message: "Prefer '%s' over '%s'."
+link: https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/term-collections/
+level: warning
+ignorecase: true
+action:
+  name: replace
+swap:
+  "(?:drive C:|drive C>|C: drive)": drive C
+  "24/7": every day
+  "12:00 midnight": midnight
+  "12:00 noon": noon
+  DMZ: perimeter network
+  microsoft cloud: cloud
+  microsoft recommends: we recommend
+  '(?:the )?World Wide Web(?! Consortium)': the web

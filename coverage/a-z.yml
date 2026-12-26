@@ -502,7 +502,7 @@ microsoft-account: false
 microsoft-ai: false
 software-license-terms: true #Terms.yml
 microsoft-store: false
-midnight: true #Terms.yml
+midnight: true #TermsAsWritten.yml
 million-m: false
 minimize-button-minimize: true #Terms.yml
 minus-sign: false
